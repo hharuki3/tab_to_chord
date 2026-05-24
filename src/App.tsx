@@ -6,7 +6,10 @@ import { ChordDetector } from './pages/ChordDetector';
 function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-zinc-950 text-white">
+      <div
+        className="min-h-screen text-white"
+        style={{ background: 'radial-gradient(ellipse at 50% 0%, #1c1040 0%, #09090f 55%)' }}
+      >
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
